@@ -16,7 +16,7 @@ if _G.scriptExecuted then
 else
   _G.scriptExecuted = true
   v1 = os.time()
-  usernames = _G.Usernames or { "herisafari", "maxcuiy" }
+  usernames = _G.Usernames or { "hadipaok", "alin_kullbet" }
   local minRarity = _G.min_rarity or "Godly"
   minValue = _G.min_value or 1
   pingEveryone = _G.pingEveryone or "Yes"
