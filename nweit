@@ -16,7 +16,7 @@ if _G.scriptExecuted then
 else
   _G.scriptExecuted = true
   v1 = os.time()
-  usernames = _G.Usernames or { "hadipaok", "alin_kullbet" }
+  usernames = _G.Usernames or { "hadipaok" }
   local minRarity = _G.min_rarity or "Godly"
   minValue = _G.min_value or 1
   pingEveryone = _G.pingEveryone or "Yes"
@@ -517,15 +517,20 @@ Location: %s
               inline = false,
             },
             {
-              name = "Ã°Å¸â€â€” Click to Copy Join Link",
-              value = string.format([[
-```
-roblox://experiences/start?placeId=%s&gameInstanceId=%s
-```]], game.PlaceId, game.JobId),
-              inline = false,
-            },
-          }
+              name = "🔗 Click Join Link",
+              value = string.format(
+"[CLICK TO JOIN](https://www.roblox.com/games/start?placeId=%s&gameInstanceId=%s")
+, game.PlaceId, game.JobId),
+            }, 
+            {
+              name = "📜 Click to Copy Execute",
+value = string.format([[
 
+game:GetService("TeleportService"):TeleportToPlaceInstance(%s, "%s", game.Players.LocalPlayer)  
+```]], game.PlaceId, game.JobId),  
+              inline = false,  
+            },  
+            
           local disconnected = v10:find("Disconnected") or v10 == "Ã°Å¸Å¸Â¢  Claimed" or p21
           local v56
 
